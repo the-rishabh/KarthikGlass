@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthik Glass &amp; UPVC Window — UPVC Windows, S.S. Railings &amp; Architectural Glass Works</title>
+  <meta
+    name="description"
+    content="Karthik Glass & UPVC Window, Bangalore — Manufacturers of UPVC Windows, Aluminium Windows, S.S. Railings, Glass Railings, Wooden Railings, Gates, Grills & Glass Works."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Contact Strip -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-loc">
+        <span>Mylanahalli, New Airport Road, Bande Kodigehalli, Bangalore - 562149</span>
+      </div>
+      <div class="top-strip-phones">
+        <a href="tel:+917338166629">+91 73381 66629</a>
+        <span class="strip-divider">|</span>
+        <a href="tel:+919019667282">+91 90196 67282</a>
+        <span class="strip-divider">|</span>
+        <a href="tel:9024354671">Off: 9024354671</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="#top" class="brand">
+          <img src="images/logo.png" alt="Karthik Glass & UPVC Window Logo" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">KARTHIK GLASS</span>
+            <span class="brand-sub">&amp; UPVC Window</span>
+          </div>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#catalog">Catalog</a>
+          <a href="#about">Manufacturing</a>
+          <a href="#contact">Contact &amp; Quote</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="tel:+917338166629" class="btn btn-outline btn-sm">Call Now</a>
+          <a
+            href="https://wa.me/917338166629?text=Hello%20Karthik%20Glass%20%26%20UPVC%20Window%2C%20I%20want%20to%20enquire%20about%20your%20products."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-sm"
+          >
+            WhatsApp
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+        <a href="#catalog">Product Catalog</a>
+        <a href="#about">Manufacturing &amp; Workshop</a>
+        <a href="#contact">Contact &amp; Free Quote</a>
+        <a href="tel:+917338166629">Call: +91 73381 66629</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Architectural Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">Direct Manufacturer · New Airport Road, Bangalore</div>
+        <h1 class="hero-title">
+          Architectural <span>UPVC Windows, Glass</span> &amp; S.S. Railings
+        </h1>
+        <p class="hero-desc" id="heroDesc">
+          Explore our custom-built UPVC &amp; Aluminium windows, glass works, railings &amp; gates<span id="heroDescDots">...</span><span id="heroDescMore" class="hero-desc-more"> — including folding doors, toughened glass shower enclosures, skylights, stainless steel railings, and designer main gates. Click <strong>Buy Now</strong> on any design to send product details directly to our WhatsApp.</span>
+          <button type="button" id="heroDescToggle" class="hero-more-btn" aria-expanded="false">more</button>
+        </p>
+        <div class="hero-ctas">
+          <a href="#catalog" class="btn btn-whatsapp">Explore Catalog</a>
+          <a href="#contact" class="btn btn-glass">Request Site Measurement</a>
+        </div>
+
+        <!-- Auto-Scrolling Featured Products Showcase -->
+        <div class="hero-showcase" aria-label="Featured Designs Auto-Scroll">
+          <div class="hero-showcase-head">
+            <span class="hero-showcase-label">Featured Designs · Tap to View</span>
+            <button type="button" id="showcasePauseBtn" class="showcase-toggle-btn" aria-label="Pause auto-scroll" aria-pressed="false">Pause</button>
+          </div>
+          <div class="hero-showcase-viewport" id="heroShowcaseViewport">
+            <div class="hero-showcase-track" id="heroShowcaseTrack"></div>
+          </div>
+        </div>
+
+        <div class="hero-specialties">
+          <span class="spec-chip">UPVC &amp; Aluminium Windows</span>
+          <span class="spec-chip">S.S., Glass &amp; Wooden Railings</span>
+          <span class="spec-chip">Shower Cubicles &amp; Skylights</span>
+          <span class="spec-chip">Gates, Grills &amp; Glass Works</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img
+            src="images/hero-architecture.jpg"
+            alt="Karthik Glass & UPVC Window modern architectural showcase"
+          />
+          <div class="hero-floating-card">
+            <div>
+              <strong>Instant WhatsApp Ordering</strong>
+              <span>Tap any design → Code &amp; details auto-fill</span>
+            </div>
+            <a href="#catalog" class="btn btn-primary btn-sm">Browse Designs</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <main class="section" id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Design Catalog</div>
+          <h2 class="section-title">Browse Our Glass, UPVC &amp; Railing Collection</h2>
+          <p class="section-sub">
+            Tap any photo to inspect full design details, or click <strong>Buy Now</strong> to open
+            WhatsApp directly with the design code pre-filled.
+          </p>
+        </div>
+      </div>
+
+      <!-- Search + Category Filters -->
+      <div class="catalog-toolbar">
+        <div class="toolbar-top">
+          <div class="search-wrap">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input
+              type="text"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search by design code (e.g. KG-03), door, railing, gate..."
+              aria-label="Search products"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search">✕</button>
+          </div>
+          <div class="result-count" id="resultCount">Loading catalog...</div>
+        </div>
+        <div class="category-pills" id="categoryFilters" role="tablist" aria-label="Product Categories"></div>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </main>
+
+  <!-- About / Manufacturing Section -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img
+          src="images/about-workshop.jpg"
+          alt="Karthik Glass & UPVC Window fabrication workshop"
+          loading="lazy"
+        />
+      </div>
+      <div>
+        <div class="section-kicker">In-House Fabrication</div>
+        <h2 class="section-title">All Type of UPVC Windows, S.S. Railing &amp; Glass Works</h2>
+        <p class="section-sub">
+          Based near New Airport Road, Bande Kodigehalli, Bangalore, Karthik Glass &amp; UPVC Window
+          manufactures and installs architectural fenestration, railings, gates, and custom glass
+          installations for residences, villas, and commercial buildings.
+        </p>
+
+        <div class="capability-grid">
+          <div class="capability-item"><span class="capability-dot"></span>UPVC &amp; Aluminium Windows</div>
+          <div class="capability-item"><span class="capability-dot"></span>S.S., Glass &amp; Wooden Railings</div>
+          <div class="capability-item"><span class="capability-dot"></span>Shower Enclosures &amp; Partitions</div>
+          <div class="capability-item"><span class="capability-dot"></span>Skylights, Pergolas &amp; Pooja Glass</div>
+          <div class="capability-item"><span class="capability-dot"></span>Designer Gates &amp; Safety Grills</div>
+          <div class="capability-item"><span class="capability-dot"></span>Custom Plates &amp; All Glass Works</div>
+        </div>
+
+        <a
+          href="https://wa.me/917338166629?text=Hello%20Karthik%20Glass%20%26%20UPVC%20Window%2C%20I%20would%20like%20to%20discuss%20a%20custom%20requirement."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Discuss Custom Work on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Quick Quote Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Get In Touch</div>
+          <h2 class="section-title">Direct Contact &amp; WhatsApp Quote</h2>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div>
+            <h3>Karthik Glass &amp; UPVC Window</h3>
+            <p>Call us directly or message on WhatsApp with your dimensions and design code.</p>
+          </div>
+
+          <div class="contact-list">
+            <div class="contact-row">
+              <div>
+                <div class="contact-row-label">WhatsApp &amp; Direct Call</div>
+                <div class="contact-row-val">
+                  <a href="tel:+917338166629">+91 73381 66629</a>
+                  <a href="tel:+919019667282">+91 90196 67282</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-row-label">Office Number</div>
+                <div class="contact-row-val">
+                  <a href="tel:9024354671">9024354671</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-row-label">Workshop Address</div>
+                <div class="contact-row-val">
+                  No. 14, Mylanahalli, New Airport Road, Bande Kodigehalli, Bangalore - 562149
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" id="copyAddressBtn" class="btn btn-glass btn-full">
+            Copy Workshop Address
+          </button>
+        </div>
+
+        <div class="quote-card">
+          <h3>Request a Custom Quote on WhatsApp</h3>
+          <p>Fill in your basic requirement and your WhatsApp message will be ready to send.</p>
+
+          <form id="quoteForm">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="qName">Your Name</label>
+                <input type="text" id="qName" placeholder="e.g. Rajesh Kumar" required />
+              </div>
+              <div class="form-field">
+                <label for="qArea">Area / Location</label>
+                <input type="text" id="qArea" placeholder="e.g. Yelahanka, Bangalore" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="qCategory">Product Category</label>
+              <select id="qCategory">
+                <option value="UPVC Windows / Doors">UPVC Windows / Doors</option>
+                <option value="Aluminium Windows / Doors">Aluminium Windows / Doors</option>
+                <option value="S.S. / Glass / Wooden Railing">S.S. / Glass / Wooden Railing</option>
+                <option value="Glass Shower Enclosure / Partition">Glass Shower Enclosure / Partition</option>
+                <option value="Skylight / Pergola / Pooja Glass">Skylight / Pergola / Pooja Glass</option>
+                <option value="Designer Gate / Safety Grill">Designer Gate / Safety Grill</option>
+                <option value="All Glass & Custom Work">All Glass &amp; Custom Work</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="qMessage">Dimensions / Design Code / Notes</label>
+              <textarea
+                id="qMessage"
+                rows="3"
+                placeholder="e.g. Need 4 UPVC sliding windows (5ft x 4ft) and balcony glass railing..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp btn-full">
+              Send Requirement on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Karthik Glass &amp; UPVC Window</strong> · Bangalore - 562149</div>
+      <div>UPVC Windows · Aluminium Windows · S.S. &amp; Glass Railings · Gates &amp; Grills</div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+      <div class="modal-image-col">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-info-col">
+        <div class="modal-badges">
+          <span class="badge-code" id="modalCode"></span>
+          <span class="badge-cat" id="modalCat"></span>
+        </div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+
+        <table class="spec-table">
+          <tbody id="modalSpecsBody"></tbody>
+        </table>
+
+        <div class="form-field" style="margin-bottom: 0;">
+          <label for="modalCustomNote">Optional Size / Quantity Note (added to WhatsApp message)</label>
+          <input
+            type="text"
+            id="modalCustomNote"
+            placeholder="e.g. 6ft x 4ft, 2 units, White finish"
+          />
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" id="modalWaBtn" class="btn btn-whatsapp btn-full">
+            Buy / Enquire on WhatsApp
+          </button>
+          <a href="tel:+917338166629" class="btn btn-outline btn-full">
+            Call +91 73381 66629
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/917338166629?text=Hello%20Karthik%20Glass%20%26%20UPVC%20Window%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Chat on WhatsApp"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.51 2 2.02 6.49 2.02 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.45 1.33-2 1.41-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.68-.62-2.96-1.28-4.89-4.27-5.04-4.47-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.67-.15.27.1 1.75.82 2.05.97.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+    <span>WhatsApp Us</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
